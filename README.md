@@ -1,6 +1,5 @@
 # Hyperuniform Point Clouds Database
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23605844.svg)](https://doi.org/10.5281/zenodo.23605844)
 ![Downloads](https://img.shields.io/github/downloads/For-a-few-DPPs-more/hyperuniform-samplers/total)
 [![GitHub](https://img.shields.io/badge/GitHub-hyperuniform--samplers-181717?logo=github)](https://github.com/For-a-few-DPPs-more/hyperuniform-samplers)
 
