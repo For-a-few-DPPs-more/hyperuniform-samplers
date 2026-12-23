@@ -1,7 +1,7 @@
 # Hyperuniform Point Clouds Database
 
-![Downloads](https://img.shields.io/github/downloads/For-a-few-DPPs-more/hyperuniform-samplers/total)
 [![GitHub](https://img.shields.io/badge/GitHub-hyperuniform--samplers-181717?logo=github)](https://github.com/For-a-few-DPPs-more/hyperuniform-samplers)
+![Downloads](https://img.shields.io/github/downloads/For-a-few-DPPs-more/hyperuniform-samplers/total)
 
 This repository distributes the Hyperuniform samples database, published  on [Zenodo](https://doi.org/10.5281/zenodo.23605844). The database contains hyperuniform point clouds (e.g. blue noise) on the unit hypercube [0,1)ᴰ.
 
